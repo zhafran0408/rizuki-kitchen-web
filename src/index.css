@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+@theme {
+  /* 1. Jika ingin mengubah atau menambah warna merah khusus biar makin premium */
+  --color-brand-red: #8b0000; /* Merah gelap premium */
+  --color-rizuki-dark: #111111; /* Hitam pekat */
+
+  /* 2. Jika ingin memasukkan font kustom Jepang atau Sans tebal */
+  --font-display: "Plus Jakarta Sans", "Inter", sans-serif;
+}
